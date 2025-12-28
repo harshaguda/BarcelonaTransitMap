@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        .transit-layer-control {
+            font-family: inherit;
+            min-width: 220px;
+            padding: 10px 12px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+        }
+        .transit-layer-control h3 {
+            margin: 0 0 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .transit-layer-control .transit-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 8px;
+        }
+        .transit-layer-control button {
+            border: 1px solid #cccccc;
+            background: #f0f0f0;
+            color: #333333;
+            font-size: 12px;
+            padding: 2px 8px;
+            cursor: pointer;
+        }
+        .transit-layer-control button:hover {
+            background: #e2e2e2;
+        }
+        .transit-layer-control ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            max-height: 220px;
+            overflow-y: auto;
+        }
+        .transit-layer-control li {
+            margin-bottom: 4px;
+        }
+        .transit-layer-control label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .transit-layer-control input[type="checkbox"] {
+            cursor: pointer;
+        }
+        </style>
+
+        <style>
+        #map {
+            width: 1012px;
+            height: 695px;
+        }
+        </style>
+        <title></title>
+    </head>
+    <body>
+        <div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="layers/L1_1.js"></script><script src="layers/L2_2.js"></script><script src="layers/L3_3.js"></script><script src="layers/L4_4.js"></script><script src="layers/L5_5.js"></script><script src="layers/L6_6.js"></script><script src="layers/L7_7.js"></script><script src="layers/L8_8.js"></script><script src="layers/L9_9.js"></script><script src="layers/L10_10.js"></script><script src="layers/L11_11.js"></script><script src="layers/L12_12.js"></script><script src="layers/StationNames_13.js"></script>
+        <script src="styles/L1_1_style.js"></script><script src="styles/L2_2_style.js"></script><script src="styles/L3_3_style.js"></script><script src="styles/L4_4_style.js"></script><script src="styles/L5_5_style.js"></script><script src="styles/L6_6_style.js"></script><script src="styles/L7_7_style.js"></script><script src="styles/L8_8_style.js"></script><script src="styles/L9_9_style.js"></script><script src="styles/L10_10_style.js"></script><script src="styles/L11_11_style.js"></script><script src="styles/L12_12_style.js"></script><script src="styles/StationNames_13_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>
+        <script src="./resources/transit-layer-control.js"></script>
+    </body>
+</html>
